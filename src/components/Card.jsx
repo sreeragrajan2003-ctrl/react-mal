@@ -1,8 +1,9 @@
 import { useContext } from "react";
 import { CountContext } from "../App";
+import useCount from "../hooks/useCount";
 
 export default function Card(){
-    const { count } = useContext(CountContext);
+    const { count } = useCount();
 
     return(
         <div>
